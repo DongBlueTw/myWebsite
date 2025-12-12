@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>董力嘉的個人作品集</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <nav id="navbar">
+      <div class="nav-brand">
+        <a href="./index.html">My Website</a>
+        <button class="hamburger-icon" aria-label="Toggle navigation">
+          <span>&#9776;</span>
+        </button>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link active">關於我</a></li>
+        <li><a href="#portfolio" class="nav-link">作品集</a></li>
+        <li><a href="#contact" class="nav-link">連絡我</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- About Section -->
+      <section id="about" class="section active">
+        <div class="hero">
+          <div class="hero-content">
+            <div class="hero-text">
+              <h1>你好，我是 董力嘉</h1>
+              <p>以轉職成前端工程師為目標努力學習中</p>
+            </div>
+            <img
+              src="images/profile_photo.png"
+              alt="My Photo"
+              class="profile-photo"
+            />
+          </div>
+        </div>
+        <h2 style="margin: 0 2.5rem">履歷</h2>
+        <div class="resume-container">
+          <div class="resume-table">
+            <div class="resume-entry">
+              <div class="resume-key">自我簡介</div>
+              <div class="resume-value">
+                　　畢業於餐旅管理系，過去曾擔任餐廳外場服務人員、電話客服、飯店房務與櫃檯接待，也在百貨公司銷售按摩椅與運動器材，累積了豐富的第一線服務與溝通經驗。這些年來，逐漸對網頁設計與前端技術產生濃厚興趣，並決定踏出舒適圈，轉換跑道投入新的挑戰。<br />　　現在正積極學習HTML、CSS
+                和JavaScript，享受從零開始打造畫面的成就感，並持續培養解決問題的能力。期望未來能結合過去在服務業所累積的耐心與細心，成為一名既具技術力又懂使用者體驗的前端工程師。
+              </div>
+            </div>
+            <div class="resume-entry">
+              <div class="resume-key">學歷</div>
+              <div class="resume-value">
+                私立東海大學餐旅管理學系碩士班 (2013/09 - 2016/02)
+              </div>
+            </div>
+            <div class="resume-entry">
+              <div class="resume-key">經歷</div>
+              <div class="resume-value">
+                <ol>
+                  <li>麥當勞 | 計時組長</li>
+                  <li>台糖長榮酒店 | 計時房務員</li>
+                  <li>台灣三澧股份有限公司天吉屋台南三越西門店 | 資深正職</li>
+                  <li>喬山健康科技股份有限公司 | 營業員</li>
+                  <li>遠傳電信 | 客服助理專員</li>
+                  <li>快樂角背包旅館、莎布巧寓民宿管家 | 晚班管家</li>
+                  <li>裕力開發有限公司愛河分公司 | 代理領班</li>
+                </ol>
+              </div>
+            </div>
+            <div class="resume-entry">
+              <div class="resume-key">語言能力</div>
+              <div class="resume-value">中文 (母語), 英文 (略懂)</div>
+            </div>
+          </div>
+          <!-- Right side photo for resume section as requested -->
+          <div class="resume-photo">
+            <img src="images/profile_outdoor.jpg" alt="My Photo" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Portfolio Section -->
+      <section id="portfolio" class="section">
+        <h2>我的作品</h2>
+        <div class="project-card-container">
+          <!-- Project 1 -->
+          <a
+            href="./project01/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="project-card">
+              <div class="card-content">
+                <img src="images/project1-圍棋網站.png" alt="圍棋網站截圖" />
+                <div class="project-info">
+                  <h3>圍棋資訊網</h3>
+                  <hr />
+                  <p>跟著課程製作的靜態網頁，過程中學習如何使用HTML、CSS。</p>
+                </div>
+              </div>
+            </div>
+          </a>
+          <!-- Project 2 -->
+          <a
+            href="./project02/index.html"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="project-card">
+              <div class="card-content">
+                <img
+                  src="images/project2-日本旅遊網站.png"
+                  alt="日本旅遊網站截圖"
+                />
+                <div class="project-info">
+                  <h3>日本旅遊推薦</h3>
+                  <hr />
+                  <p>單頁靜態網頁製作，從中學習相關排版技巧。</p>
+                </div>
+              </div>
+            </div>
+          </a>
+          <!-- Project 3 -->
+          <a href="./index.html">
+            <div class="project-card">
+              <div class="card-content">
+                <img src="images/project3-myWebsite.png" alt="個人作品集網站" />
+                <div class="project-info">
+                  <h3>董力嘉的作品集</h3>
+                  <hr />
+                  <p>
+                    運用 Gemini 和 Antigravity 輔助生成網頁，再透過 HTML/CSS
+                    修改，掌握基礎的靜態作品集網站建構技能。
+                  </p>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <!-- Project 3 End -->
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section">
+        <h2>連絡我</h2>
+        <div class="contact-links">
+          <a
+            href="https://github.com/DongBlueTw"
+            class="contact-btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/dongbluetw/"
+            class="contact-btn"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <a href="mailto:DongBlueTw@email.com" class="contact-btn">Email</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

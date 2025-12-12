@@ -1,0 +1,196 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: DFkai-sb, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: normal;
+}
+
+header div.top {
+  padding: 1rem;
+  background-image: url("./images/background.png");
+}
+
+header div.top h1 {
+  font-size: 2.5rem;
+}
+
+header div.top h3 {
+  font-size: 1rem;
+}
+header nav {
+  background-color: black;
+}
+
+header nav ul {
+  display: flex;
+  list-style-type: none;
+}
+header nav ul li {
+  padding: 0.8rem 1.2rem;
+}
+
+header ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.25rem;
+  transform: all 0 ease;
+}
+header ul li a:hover {
+  color: yellow;
+}
+
+.active {
+  color: yellow;
+}
+
+main {
+  display: flex;
+  flex-wrap: warp;
+}
+main.no-flex {
+  display: block;
+}
+
+main section {
+  padding: 1rem;
+}
+section.left {
+  flex: 1 1 200px;
+}
+section.left img {
+  width: 90%;
+}
+section.left h3 {
+  margin-bottom: 1rem;
+}
+section.left table {
+  margin-top: 1rem;
+}
+section.left table,
+td {
+  padding: 0.25rem;
+}
+section.right {
+  flex: 4 1 500px;
+}
+
+section.right h3 {
+  font-size: 1.5rem;
+  padding-top: 0.5rem;
+}
+p {
+  padding: 0.5rem 0rem;
+  /* 其他地方也可以用到，所以這邊就這樣寫來設定整個網站頁面中所有的P tag */
+}
+section.right ul {
+  margin-left: 2rem;
+}
+section h3 {
+  font-size: 1.5rem;
+  padding-top: 0.5rem;
+}
+div.player {
+  border: 3px solid orange;
+  margin: 2rem;
+  padding: 0.5rem;
+}
+.player h4 {
+  font-size: 1.5rem;
+  padding: 0.5rem 0rem;
+}
+.player h5 {
+  font-size: 1.05rem;
+  color: green;
+}
+
+.japan {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 1rem;
+}
+div.japan div.image {
+  flex: 1 1 300px;
+  display: flex;
+  align-items: center;
+}
+
+div.japan div.image img {
+  width: 100%;
+}
+div.japan div.imfo {
+  flex: 3 1 600px;
+  padding: 2rem;
+}
+
+div.japan div.imfo ul {
+  margin-left: 2rem;
+}
+
+div.competition {
+  display: flex;
+  flex-wrap: wrap;
+}
+div.competition div.text {
+  flex: 5 1 300px;
+  padding: 1rem;
+}
+div.competition div.text h3 {
+  font-size: 2rem;
+  color: rgb(10, 117, 108);
+}
+div.competition ul {
+  margin-left: 2rem;
+}
+#piechart {
+  flex: 1 1 300px;
+}
+div.china {
+  padding: 1rem;
+}
+
+div.china h3 {
+  font-size: 2rem;
+  color: rgb(10, 117, 108);
+}
+
+div.china-competition {
+  padding: 1rem;
+}
+div.china-competition h3 {
+  font-size: 2rem;
+  color: rgb(10, 117, 108);
+}
+
+div.china-competition thead {
+  background-color: #258c6a;
+  color: #e4f1ec;
+}
+
+div.taiwan-text {
+  padding: 1rem;
+}
+
+div.taiwan-text h3 {
+  font-size: 2rem;
+  color: #187d75;
+}
+
+div.taiwan-text ul {
+  margin-left: 2rem;
+}
+
+@media screen and (width < 600px) {
+  header nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
